@@ -1,0 +1,41 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Flutter / Dart
+build/
+.dart_tool/
+.project
+.packages
+.pub-cache/
+.pub/
+android/
+ios/
+linux/
+macos/
+windows/
+*.js
+*.js.map
+*.js_
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Local configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+robocopy_log.txt
